@@ -3,7 +3,7 @@
 CornellPad is a cross-platform application that enables a user to take notes using the Cornell Note Taking Method, which many people find to be a very effective method. These notes are organized in topics, which are themselves organized in libraries. You can create more than one library in CornellPad, and switch between them whenever you like. This is the fundamental approach to organizing your notes.
 
 * [[Libraries]]
-* Topics
+* [[Topics]]
 * Notes
 * Note Entries
 
