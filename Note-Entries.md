@@ -1,0 +1,7 @@
+A note entry consists of an editor for you to enter cues and a separate editor to enter your notes in. You can see an empty note entry in the following image, which features the dark theme on Windows:
+
+<img src="https://github.com/CornellPad/CornellPad/assets/49669874/7fbb7f1f-f186-4b6e-a898-3cbc37a322c1" alt="Note entry on Windows with dark theme">
+
+Unfortunately, you must manually tap/click in one of the editors when you add a new note entry to a note view. See the UI design section of [[Notes]] for information as to why this is the case. These editors do not have a character length limit, but it was expected that each cue/note pair would be limited in length. _Currently (as of 3/21/2024) there is a known problem where visual issues may occur on MacOS if too much text is entered. The text is there, but the scrollbar doesn't move down enough to display all the entered text._
+
+To hopefully prevent accidental taps/clicks on the delete button, it was intentionally made small and placed in an out-of-the-way spot in the note entry. Pressing the delete button will display a popup warning you that deleting this note entry is irreversible, and asking you to confirm that this is indeed what you want to do. The decision to show the user a popup warning was considered carefully. The irritation at accidentally tapping/clicking the button was weighed against the real possibility that important data could be lost on a simple misclick.
