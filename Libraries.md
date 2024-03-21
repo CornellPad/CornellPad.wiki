@@ -1,4 +1,3 @@
-# Libraries
 The following image shows the library view in Android. This is the first view that you will see when starting the app.
 
 <img src="https://github.com/CornellPad/CornellPad/assets/49669874/50bbd597-ce3d-437a-8784-4616b8eab020" height="600" alt="Library view on Android">
