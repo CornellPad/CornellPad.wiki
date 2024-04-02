@@ -13,6 +13,6 @@ While it was initially expected that all four major platforms would be supported
 ## UI Themes
 There are three themes for CornellPad. A light, dark, and visually impaired theme. You can see what each theme looks like by following one of the links below.
 
-* Light
-* Dark
-* Visually Impaired
+* [[Light]]
+* [[Dark]]
+* [[Visually Impaired]]
